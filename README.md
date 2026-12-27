@@ -20,6 +20,7 @@ An administrator opens **Settings > Data > Check for updates**. Jelas makes a ba
 Without internet on the shop PC, download `Jelas.exe` on another computer, bring it on a USB drive, and choose
 **Settings > Data > Update from a file**. Jelas only accepts files signed by its maker.
 
+How to use it is in the [user guide](docs/USER-GUIDE.md) and the [administrator guide](docs/ADMIN-GUIDE.md).
 What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Privacy
