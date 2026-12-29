@@ -2,6 +2,17 @@
 
 ## ver 0.1
 
+### ver 0.1.0-beta.4
+_2026-12-29_
+
+_Changes_
+- **Paper:** receipts and prescriptions are made for A4, like the health record.
+
+_Fixes_
+- **Paper on Windows 11:** a printer set to Letter now prints on A4.
+- **Small screens:** nothing is cut off any more. Below 1240 pixels wide, the health record and the prescription scroll
+  sideways. Where Windows enlarges everything a lot, Jelas is enlarged only as far as it fits.
+
 ### ver 0.1.0-beta.3
 _2026-12-29_
 

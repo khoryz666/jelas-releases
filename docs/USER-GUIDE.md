@@ -81,12 +81,13 @@ Orders not yet collected are listed on **Home** under **Ready to collect**, with
 
 | Paper | Where |
 |---|---|
-| Receipt, A5 | Transaction history, **Print receipt** |
-| Prescription, A5 | An Rx tab, **Print Rx** |
-| Health record, A4 | Health tab, **Print** |
+| Receipt | Transaction history, **Print receipt** |
+| Prescription | An Rx tab, **Print Rx** |
+| Health record | Health tab, **Print** |
 
-The prescription also shows the lab name and lab remarks, but not the general remarks. You can choose another paper size in
-the print window.
+Everything prints on A4. If another size comes out, set the printer's default paper size to A4 in Windows.
+
+The prescription also shows the lab name and lab remarks, but not the general remarks.
 
 ### Follow up
 
