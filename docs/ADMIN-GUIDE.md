@@ -57,10 +57,14 @@ prescription.
 accounts. It goes by the date of the visit. This means that cards entered later still appear on the right day, and the
 report of a day can grow.
 
+Deleting an order takes its payments off the day they were made. The report of the day it was deleted lists it below the
+payments, with what had been paid, so you can explain a refund. That amount is not taken off the total.
+
 ## Backups
 
 Jelas makes one backup a day by itself in `data\backups` and keeps the newest 14. They do not help when the disk fails,
-so copy one to a USB drive every week with **Settings > Data > Back up now**.
+so save one to a USB drive every week with **Settings > Data > Back up now**. **Last backup on another drive** shows when
+you last did. After 7 days without one, the title bar says **Copy a backup to a USB drive**.
 
 A backup is encrypted. It opens with the passwords and recovery code from the day it was made.
 

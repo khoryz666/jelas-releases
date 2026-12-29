@@ -66,7 +66,8 @@ bottom row for an ordinary sale. Change it when you need to.
 | Not collected yet | Untick **Collected**. |
 | Paid by card | Choose it under **Method**. |
 
-Jelas asks once when a value looks like a slip, such as a plus instead of a minus. **Save as typed** keeps it.
+Jelas asks once when a value looks like a slip, such as a plus instead of a minus. **Save as typed** keeps it,
+F2 does not.
 
 ### Balance and collection
 
@@ -84,7 +85,8 @@ Orders not yet collected are listed on **Home** under **Ready to collect**, with
 | Prescription, A5 | An Rx tab, **Print Rx** |
 | Health record, A4 | Health tab, **Print** |
 
-You can choose another paper size in the print window.
+The prescription also shows the lab name and lab remarks, but not the general remarks. You can choose another paper size in
+the print window.
 
 ### Follow up
 
@@ -119,4 +121,4 @@ side bar changes your own password.
 | Has a cylinder but no axis | A new cylinder needs an axis. Old records without one can still be saved. |
 | Take the full payment before marking the order as collected | Use **Take payment** first. |
 | Enter the date as year-month-day | Write `2026-12-27`. A visit cannot be in the future. |
-| Today's backup failed, in the title bar | Tell an administrator. |
+| Today's backup failed, or Copy a backup to a USB drive, in the title bar | Tell an administrator. |

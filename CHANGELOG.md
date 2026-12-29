@@ -2,6 +2,19 @@
 
 ## ver 0.1
 
+### ver 0.1.0-beta.2
+_2026-12-29_
+
+_Fixes_
+- **Printed prescription:** now says whether the Add is near or intermediate and the height is segment or pupil, and shows
+  the lab name and lab remarks.
+- **Day report:** also lists the orders deleted that day, with what had been paid. The activity log keeps the order number
+  and that amount.
+- **Typing slips:** holding F2 no longer answers the question about an unusual power. Choose **Save as typed** to keep it.
+- **Duplicate I/C number:** also found when the old system kept the number without dashes.
+- **Backups:** Settings shows when a backup was last saved on another drive, and the title bar asks for one after 7 days.
+- **Lock:** a follow-up or another window that is open when Jelas locks is still there afterwards, with what was typed.
+
 ### ver 0.1.0-beta
 _2026-12-27_
 
