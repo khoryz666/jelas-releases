@@ -2,6 +2,15 @@
 
 ## ver 0.1
 
+### ver 0.1.0-beta.3
+_2026-12-29_
+
+_Fixes_
+- **First set-up:** Enter goes to the next step instead of opening "Restore a backup".
+- **Printed health record:** says whether the Add is near or intermediate and the height is segment or pupil.
+- **Follow-ups:** pressing F2 twice, or holding it, no longer saves empty follow-ups.
+- **Messages:** holding F2 no longer closes a message before it can be read.
+
 ### ver 0.1.0-beta.2
 _2026-12-29_
 
