@@ -2,6 +2,12 @@
 
 ## ver 0.1
 
+### ver 0.1.0-beta.5
+_2026-12-31_
+
+_Fixes_
+- **Security & reliability:** enforce customer column allowlist at runtime, wipe database keys when background stores close and after Argon2 key derivation, bounds-check analysis date indices, clean up temporary backup files on error, and guard Windows COM teardown during updates.
+
 ### ver 0.1.0-beta.4
 _2026-12-29_
 
